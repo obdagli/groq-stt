@@ -1,0 +1,10 @@
+.omx/
+
+# Local environment and secret files
+.env
+.env.*
+*.local.env
+config.env
+
+# Local scratch and generated artifacts
+*.log
